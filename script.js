@@ -1,6 +1,6 @@
 (function initTheme() {
   const themeToggle = document.getElementById("themeButton");
-
+ 
   if (!themeToggle) return;
 
   const body = document.body;
