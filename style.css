@@ -13,7 +13,7 @@
   --footer-bg: #eae5f0;
   --footer-text: #51465d;
 }
- 
+
 body.dark {
   --background: #1c1a22;
   --surface: #27232e;
@@ -1020,31 +1020,56 @@ body.dark .contact-form textarea {
 
   .navbar {
     width: calc(100% - 28px);
-    justify-content: center;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 18px 10px;
+    padding: 16px;
+    border-radius: 20px;
   }
 
   .portfoilo {
-    margin-right: auto;
+    margin: 0;
+    font-size: 1.5rem;
   }
 
   .nav-right {
-    width: 100%;
-    justify-content: space-between;
+    display: contents;
   }
 
   .nav-links {
-    flex: 1;
-    justify-content: center;
+    grid-column: 1 / -1;
+    grid-row: 2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
     gap: 5px;
+    flex-wrap: nowrap;
   }
 
   .nav-links a {
-    padding: 8px 10px;
-    font-size: 0.8rem;
+    padding: 9px 7px;
+    font-size: 0.78rem;
+    white-space: nowrap;
   }
 
   .nav-divider {
     display: none;
+  }
+
+  #themeButton {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: end;
+    padding: 9px 12px;
+    gap: 7px;
+    font-size: 0.8rem;
+  }
+
+  #themeButton svg {
+    width: 17px;
+    height: 17px;
   }
 
   .technical-grid {
@@ -1053,6 +1078,25 @@ body.dark .contact-form textarea {
 
   .soft-skills-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 380px) {
+  .navbar {
+    padding: 13px 10px;
+  }
+
+  .portfoilo {
+    font-size: 1.3rem;
+  }
+
+  .nav-links {
+    gap: 3px;
+  }
+
+  .nav-links a {
+    padding: 8px 5px;
+    font-size: 0.7rem;
   }
 }
 
