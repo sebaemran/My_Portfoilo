@@ -1,6 +1,6 @@
 (function initTheme() {
   const themeToggle = document.getElementById("themeButton");
- 
+
   if (!themeToggle) return;
 
   const body = document.body;
@@ -94,6 +94,7 @@
     .section-heading,
     .technical-card,
     .soft-skill,
+    .training-card,
     .project,
     #connect > h2,
     #connect > .section-description,
