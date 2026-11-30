@@ -1,62 +1,87 @@
-Personal Portfolio — Project 04
+# Personal Portfolio Website
 
-About the Project
+A responsive personal portfolio website built from scratch to showcase my technical skills, projects, training experience, and professional background.
 
-This project is a personal portfolio website created to showcase my skills, projects, interests, and contact information.
+The portfolio provides an overview of my development journey and serves as a central place to explore my work and get in touch with me.
 
-The website is built from scratch using HTML5, CSS3, and JavaScript, without using frameworks or UI libraries.
+## Live Demo
 
-Features
+[Visit My Portfolio](https://sebaemran.github.io/My_Portfoilo/)
 
-About Me: A brief introduction and profile photo.
-Skills: A grid displaying my technical skills.
-Projects: A showcase of Projects 00, 01, 02, and 03, with links to their GitHub repositories.
-Hobbies: A section highlighting my personal interests.
-Contact Form: A form for visitors to enter their name, email, and message.
-Theme Switcher: An interactive button that switches between light and dark themes.
-Responsive Design: A layout that adapts to desktop and mobile screens.
+## About the Project
 
-Technologies Used
+This project was developed to create a professional online presence where I can present my skills, highlight projects I have worked on, and share my learning and training experience.
 
-HTML5
+The website is built using HTML5, CSS3, and JavaScript without relying on front-end frameworks or UI libraries.
 
-CSS3
+## Features
 
-JavaScript ES6+
+- **About Me:** A brief introduction and overview of my background.
+- **Skills:** Organized sections showcasing technical and soft skills.
+- **Projects:** A collection of personal and practical projects, including web development, mobile applications, and cybersecurity.
+- **Experience:** An overview of my training and practical learning experience.
+- **Contact Form:** Allows visitors to send messages through an integrated EmailJS service.
+- **Theme Switcher:** Interactive light and dark mode with saved theme preference.
+- **Responsive Design:** Adapts to different screen sizes, including desktops, tablets, and mobile devices.
+- **Interactive Navigation:** Smooth navigation between portfolio sections.
+- **Scroll Animations:** Subtle animations that enhance the browsing experience.
 
-Git and GitHub
+## Technologies Used
 
-Project Structure
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+- EmailJS
+- Git
+- GitHub
 
-ex00/
+## Project Structure
 
+```text
+My_Portfoilo/
+│
 ├── index.html
-
 ├── style.css
-
 ├── script.js
-
 ├── README.md
-
+│
 └── assets/
-
     └── profile.jpg
+```
 
+## How to Run Locally
 
-How to Run
+1. Clone the repository:
 
-Clone or download the repository.
+   ```bash
+   git clone https://github.com/sebaemran/My_Portfoilo.git
+   ```
 
-Open the project folder in Visual Studio Code.
+2. Open the project folder in Visual Studio Code.
 
-Open index.html in a web browser.
+3. Open `index.html` in your browser.
 
-Explore the portfolio and test the theme switcher.
+4. Explore the different sections and test the interactive features.
 
-What I Learned
+## What I Learned
 
-Through this project, I practiced building a complete web page, organizing content with semantic HTML, styling layouts with CSS Flexbox and Grid, creating responsive designs with media queries, and using JavaScript to manipulate the DOM and handle user events.
+Through this project, I improved my understanding of:
 
-Author
+- Writing clean and semantic HTML.
+- Building layouts using CSS Flexbox and Grid.
+- Creating responsive interfaces using CSS media queries.
+- Manipulating the DOM and handling events with JavaScript.
+- Implementing light and dark themes using CSS variables and JavaScript.
+- Integrating EmailJS to handle contact form submissions.
+- Organizing project files and managing source code with Git and GitHub.
 
-Created as part of Project 04 — Personal Portfolio.
+## Author
+
+**Seba Emran**
+
+- GitHub: [@sebaemran](https://github.com/sebaemran)
+- Portfolio: [Visit My Website](https://sebaemran.github.io/My_Portfoilo/)
+
+---
+
+Created as a personal project to showcase my skills, projects, and development journey.
