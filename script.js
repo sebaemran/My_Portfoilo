@@ -179,6 +179,7 @@ if (contactForm) {
 
     if (submitButton) {
       submitButton.disabled = true;
+      contactForm.setAttribute("aria-busy", "true");
 
       if (submitButton.tagName === "INPUT") {
         submitButton.value = "Sending...";
@@ -213,6 +214,7 @@ if (contactForm) {
         formStatus.className = "form-error";
       }
     } finally {
+      contactForm.removeAttribute("aria-busy");
       if (submitButton) {
         submitButton.disabled = false;
 
