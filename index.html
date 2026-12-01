@@ -27,11 +27,16 @@
       name="twitter:description"
       content="Explore my software development projects, technical skills, and cybersecurity knowledge."
     />
+    <meta
+      property="og:url"
+      content="https://sebaemran.github.io/My_Portfoilo/"
+    />
   </head>
 
   <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <header class="site-header">
-      <nav class="navbar">
+      <nav class="navbar" aria-label="Main navigation">
         <h1 class="portfoilo">Portfolio</h1>
 
         <div class="nav-right">
@@ -70,7 +75,7 @@
       </nav>
     </header>
 
-    <main class="container">
+    <main id="main-content" class="container">
       <section id="about" class="about">
         <div class="about-content">
           <h2>Seba Emran</h2>
@@ -81,14 +86,15 @@
 
           <p>
             Computer Engineer with a passion for technology, software
-            development, and cybersecurity. I have experience building mobile
-            and web applications using Flutter, Java, C#, SQL, HTML, CSS, and
-            JavaScript. Alongside software development, I have developed
-            foundational knowledge of cybersecurity concepts and practices
-            through my training at 42 Amman. I enjoy solving problems, exploring
-            new technologies, and turning ideas into practical solutions. I'm
-            always eager to learn, take on new challenges, and continue growing
-            as a technology professional.
+            development, and cybersecurity. I have worked with Flutter for
+            mobile development and HTML, CSS, and JavaScript for web
+            development, alongside Java, C#, and SQL through my studies and
+            practical projects. Through my training at 42 Amman, I gained
+            practical experience with cybersecurity fundamentals, web
+            vulnerabilities, Linux system administration, and networking. I
+            enjoy solving problems, exploring new technologies, and turning
+            ideas into practical solutions. I'm always eager to learn, take on
+            new challenges, and continue growing as a technology professional.
           </p>
 
           <div class="about-tags">
@@ -104,11 +110,19 @@
             </a>
 
             <a href="#contact" class="secondary-link"> Contact Me </a>
+            <a
+              href="./assets/Seba Emran-CV.pdf"
+              class="secondary-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View My CV
+            </a>
           </div>
         </div>
 
         <div class="profile">
-          <img src="assets/profile.jpg" alt="Seba Emran" />
+          <img src="assets/profile.jpg" alt="Portrait of Seba Emran" />
         </div>
       </section>
 
@@ -134,6 +148,7 @@
               <span>Java</span>
               <span>C#</span>
               <span>Dart</span>
+              <span>JavaScript</span>
             </div>
           </article>
 
@@ -147,9 +162,11 @@
             </div>
 
             <div class="skill-tags">
-              <span>HTML</span>
-              <span>CSS</span>
+              <span>HTML5</span>
+              <span>CSS3</span>
               <span>JavaScript</span>
+              <span>Responsive Design</span>
+              <span>DOM Manipulation</span>
             </div>
           </article>
 
@@ -180,6 +197,7 @@
             <div class="skill-tags">
               <span>SQL</span>
               <span>Firebase</span>
+              <span>Cloud Firestore</span>
               <span>Hive</span>
               <span>SharedPreferences</span>
             </div>
@@ -195,10 +213,12 @@
             </div>
 
             <div class="skill-tags">
-              <span>Security Fundamentals</span>
               <span>Web Security</span>
+              <span>Vulnerability Assessment</span>
+              <span>OSINT</span>
+              <span>Cryptography Fundamentals</span>
+              <span>Password Security</span>
               <span>System Hardening</span>
-              <span>Security Concepts</span>
             </div>
           </article>
 
@@ -212,13 +232,12 @@
             </div>
 
             <div class="skill-tags">
-              <span>Linux</span>
-              <span>Debian</span>
-              <span>User Management</span>
-              <span>sudo</span>
-              <span>SSH</span>
-              <span>UFW</span>
-              <span>Virtualization</span>
+              <span>Debian Linux</span>
+              <span>VirtualBox</span>
+              <span>File Permissions</span>
+              <span>SSH & Firewall</span>
+              <span>LVM & Encryption</span>
+              <span>System Monitoring</span>
             </div>
           </article>
 
@@ -234,9 +253,8 @@
             <div class="skill-tags">
               <span>Networking Fundamentals</span>
               <span>IP Addressing</span>
-              <span>MAC Addresses</span>
-              <span>Network Connectivity</span>
-              <span>Troubleshooting</span>
+              <span>MAC Addressing</span>
+              <span>Device Connectivity</span>
             </div>
           </article>
 
@@ -244,7 +262,7 @@
             <div class="technical-card-top">
               <div class="technical-card-heading">
                 <span class="technical-icon">TOOL</span>
-                <h3>Tools & Scripting</h3>
+                <h3>Tools & Technologies</h3>
               </div>
               <span class="technical-number">08</span>
             </div>
@@ -252,8 +270,10 @@
             <div class="skill-tags">
               <span>Git</span>
               <span>GitHub</span>
-              <span>Bash</span>
-              <span>VirtualBox</span>
+              <span>Docker</span>
+              <span>CyberChef</span>
+              <span>John the Ripper</span>
+              <span>ExifTool</span>
             </div>
           </article>
         </div>
@@ -273,8 +293,8 @@
             <div>
               <h3>Self-Learning</h3>
               <p>
-                Taking initiative to learn new concepts and develop my skills
-                independently.
+                Taking initiative to explore new concepts, research solutions
+                and develop my skills independently.
               </p>
             </div>
           </article>
@@ -284,7 +304,8 @@
             <div>
               <h3>Problem-Solving</h3>
               <p>
-                Analyzing challenges and exploring practical ways to solve them.
+                Analyzing challenges, identifying potential solutions and
+                applying practical approaches.
               </p>
             </div>
           </article>
@@ -294,8 +315,8 @@
             <div>
               <h3>Teamwork</h3>
               <p>
-                Sharing knowledge, exchanging ideas and collaborating with
-                others.
+                Collaborating with others, sharing knowledge and contributing to
+                collective learning and problem-solving.
               </p>
             </div>
           </article>
@@ -304,16 +325,20 @@
             <span class="soft-skill-symbol">04</span>
             <div>
               <h3>Adaptability</h3>
-              <p>Adjusting to new technologies, environments and challenges.</p>
+              <p>
+                Adapting to new technologies, learning environments and changing
+                challenges.
+              </p>
             </div>
           </article>
 
           <article class="soft-skill">
             <span class="soft-skill-symbol">05</span>
             <div>
-              <h3>Fast Learning</h3>
+              <h3>Critical Thinking</h3>
               <p>
-                Understanding new concepts and applying them through practice.
+                Evaluating information, breaking down problems and making
+                logical decisions when approaching challenges.
               </p>
             </div>
           </article>
@@ -321,10 +346,44 @@
           <article class="soft-skill">
             <span class="soft-skill-symbol">06</span>
             <div>
+              <h3>Peer-to-Peer Learning</h3>
+              <p>
+                Learning collaboratively through knowledge sharing, peer
+                interaction, discussions and helping others overcome technical
+                challenges.
+              </p>
+            </div>
+          </article>
+
+          <article class="soft-skill">
+            <span class="soft-skill-symbol">07</span>
+            <div>
               <h3>Time Management</h3>
               <p>
-                Organizing tasks and balancing learning with project
-                responsibilities.
+                Organizing tasks, prioritizing responsibilities and managing
+                time effectively while working on projects.
+              </p>
+            </div>
+          </article>
+
+          <article class="soft-skill">
+            <span class="soft-skill-symbol">08</span>
+            <div>
+              <h3>Attention to Detail</h3>
+              <p>
+                Paying attention to details, reviewing work carefully and
+                identifying errors to maintain quality and accuracy.
+              </p>
+            </div>
+          </article>
+
+          <article class="soft-skill">
+            <span class="soft-skill-symbol">09</span>
+            <div>
+              <h3>Persistence</h3>
+              <p>
+                Staying committed to challenges, trying different approaches and
+                continuing to work towards solutions despite difficulties.
               </p>
             </div>
           </article>
@@ -339,6 +398,7 @@
             development.
           </p>
         </div>
+
         <div class="training-card">
           <div class="training-header">
             <div class="training-icon">🔐</div>
@@ -355,37 +415,57 @@
           <div class="training-meta">
             <span>📅 September 2026 – November 2026</span>
             <span>📍 Amman, Jordan</span>
-            <span>2 Months</span>
+            <span>Duration: 2 Months</span>
           </div>
 
           <p class="training-description">
-            Participated in a hands-on, self-directed technical training
-            experience focused on cybersecurity, Linux system administration,
-            networking, problem-solving, and collaborative learning.
+            Completed a hands-on, self-directed technical training program
+            focused on cybersecurity, web technologies, Linux system
+            administration, and networking, with an emphasis on practical
+            problem-solving and peer-to-peer learning.
           </p>
 
           <ul class="training-details">
             <li>
-              Explored cybersecurity fundamentals and web security concepts
-              through practical challenges and technical projects.
+              Practiced identifying and understanding web application
+              vulnerabilities, including SQL Injection, XSS, CSRF, SSRF, XXE,
+              SSTI, Path Traversal, and other common security issues.
             </li>
+
             <li>
-              Worked on Linux server configuration and system administration,
-              including user management, permissions, SSH, firewall
-              configuration, and security practices.
+              Completed OSINT exercises involving digital footprint research,
+              social media investigation, reverse image search, geolocation, and
+              image metadata analysis using ExifTool.
             </li>
+
             <li>
-              Practiced networking concepts through challenges involving IP and
-              MAC address configuration and connectivity testing between
-              devices.
+              Worked with cybersecurity tools such as CyberChef and John the
+              Ripper, and practiced encoding analysis and password hash
+              exercises.
             </li>
+
             <li>
-              Gained practical experience with Linux commands, Bash scripting,
-              and system monitoring concepts.
+              Gained hands-on experience with Debian Linux using VirtualBox,
+              completing system administration and security configuration tasks
+              involving users, permissions, SSH, firewall rules, disk
+              encryption, LVM, and system monitoring.
             </li>
+
             <li>
-              Developed problem-solving, independent learning, research, and
-              collaboration skills through peer-to-peer learning.
+              Practiced networking fundamentals through interactive simulations
+              involving IP and MAC address configuration and device
+              connectivity.
+            </li>
+
+            <li>
+              Built web development projects using HTML, CSS, and JavaScript,
+              and used Git, GitHub, and Docker during practical assignments.
+            </li>
+
+            <li>
+              Strengthened independent learning, technical research,
+              problem-solving, attention to detail, persistence, and
+              collaboration through peer-to-peer learning.
             </li>
           </ul>
         </div>
@@ -413,8 +493,10 @@
             <span class="project-status status-public">Public Project</span>
 
             <p>
-              An interactive web security project demonstrating common
-              vulnerabilities and their solutions through practical labs.
+              A collaborative interactive web security sandbox featuring three
+              practical labs demonstrating Mass Assignment, Race Condition, and
+              ReDoS vulnerabilities, along with their potential impact and
+              mitigation techniques.
             </p>
 
             <div class="project-tags">
@@ -443,20 +525,19 @@
               <span class="project-number">02</span>
             </div>
 
-            <span class="project-status status-progress">
-              Under Improvement
-            </span>
+            <span class="project-status status-progress"> In Progress </span>
 
             <p>
               A pantry management application that helps users organize
-              products, track quantities and monitor expiration dates.
+              products, manage quantities, track expiration dates, and securely
+              store pantry data using encrypted local storage.
             </p>
 
             <div class="project-tags">
               <span>Flutter</span>
               <span>Dart</span>
               <span>Hive</span>
-              <span>Secure Storage</span>
+              <span>Flutter Secure Storage</span>
               <span>SharedPreferences</span>
             </div>
           </article>
@@ -470,20 +551,22 @@
               <span class="project-number">03</span>
             </div>
 
-            <span class="project-status status-progress">
-              Under Improvement
-            </span>
+            <span class="project-status status-progress"> In Progress </span>
 
             <p>
-              A recipe discovery application that allows users to explore
-              recipes and manage their app preferences.
+              A recipe discovery application that fetches recipes from TheMealDB
+              API, featuring recipe search, categories, and detailed recipe
+              information. It supports Arabic and English localization,
+              customizable themes, and persistent user preferences.
             </p>
 
             <div class="project-tags">
               <span>Flutter</span>
               <span>Dart</span>
               <span>Provider</span>
+              <span>REST API</span>
               <span>JSON</span>
+              <span>SharedPreferences</span>
               <span>Localization</span>
             </div>
           </article>
@@ -497,20 +580,21 @@
               <span class="project-number">04</span>
             </div>
 
-            <span class="project-status status-progress">
-              Under Improvement
-            </span>
+            <span class="project-status status-progress"> In Progress </span>
 
             <p>
               A service booking application connecting customers with service
-              providers, including order management and location features.
+              providers, featuring order management, real-time order updates
+              through Firebase Firestore, and interactive maps with device
+              location tracking using Mapbox.
             </p>
 
             <div class="project-tags">
               <span>Flutter</span>
               <span>Dart</span>
               <span>Firebase</span>
-              <span>Google Maps</span>
+              <span>Cloud Firestore</span>
+              <span>Mapbox</span>
               <span>Geolocator</span>
             </div>
           </article>
@@ -524,19 +608,20 @@
               <span class="project-number">05</span>
             </div>
 
-            <span class="project-status status-progress">
-              Under Improvement
-            </span>
+            <span class="project-status status-progress"> In Progress </span>
 
             <p>
-              A task management application that allows users to create, edit,
-              delete and track their daily tasks.
+              A Flutter task management application that allows users to create,
+              edit, delete, and track daily tasks. The project includes local
+              data handling using SharedPreferences and JSON serialization and
+              is currently undergoing improvements.
             </p>
 
             <div class="project-tags">
               <span>Flutter</span>
               <span>Dart</span>
               <span>SharedPreferences</span>
+              <span>JSON</span>
             </div>
           </article>
 
@@ -552,8 +637,9 @@
             <span class="project-status status-public">Public Project</span>
 
             <p>
-              A personal portfolio website showcasing my skills, experience and
-              projects, with responsive design and light and dark themes.
+              A responsive personal portfolio website showcasing my technical
+              skills, training, and projects, featuring interactive light and
+              dark themes and an EmailJS-powered contact form.
             </p>
 
             <div class="project-tags">
@@ -579,7 +665,8 @@
         <h2>Connect With Me</h2>
 
         <p class="section-description">
-          Feel free to connect with me through the following platforms.
+          Feel free to reach out or connect with me through the following
+          platforms.
         </p>
 
         <div class="connect-cards">
@@ -614,7 +701,7 @@
           >
             <div class="connect-icon">GH</div>
             <h3>GitHub</h3>
-            <p>Explore my code and projects</p>
+            <p>Explore my repositories and public projects</p>
           </a>
         </div>
       </section>
@@ -627,39 +714,39 @@
         </p>
 
         <form class="contact-form" id="contact-form">
+          <label class="visually-hidden" for="name">Your Name</label>
           <input
             type="text"
             id="name"
             name="from_name"
             placeholder="Your Name"
-            aria-label="Your Name"
             autocomplete="name"
             maxlength="100"
             required
           />
 
+          <label class="visually-hidden" for="email">Your Email</label>
           <input
             type="email"
             id="email"
             name="from_email"
             placeholder="Your Email"
-            aria-label="Your Email"
             autocomplete="email"
             maxlength="254"
             required
           />
 
+          <label class="visually-hidden" for="message">Your Message</label>
           <textarea
             id="message"
             rows="5"
             name="message"
             placeholder="Write your message..."
-            aria-label="Your Message"
             maxlength="2000"
             required
           ></textarea>
 
-          <p id="form-status" aria-live="polite"></p>
+          <p id="form-status" role="status" aria-live="polite"></p>
 
           <button type="submit">Send Message</button>
         </form>
