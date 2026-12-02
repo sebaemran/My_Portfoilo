@@ -54,17 +54,7 @@
 
   if (!navLinks.length || !sections.length) return;
 
-  function updateActiveLink() {
-    let currentSection = "";
-
-    sections.forEach((section) => {
-      const sectionTop = section.getBoundingClientRect().top;
-
-      if (sectionTop <= 160) {
-        currentSection = section.id === "soft-skills" ? "skills" : section.id;
-      }
-    });
-
+  function setActiveLink(currentSection) {
     navLinks.forEach((link) => {
       const isActive = link.getAttribute("href") === `#${currentSection}`;
 
@@ -77,6 +67,30 @@
       }
     });
   }
+
+  function updateActiveLink() {
+    const activationPoint = window.innerHeight * 0.35;
+    let currentSection = "";
+
+    sections.forEach((section) => {
+      const rect = section.getBoundingClientRect();
+
+      if (rect.top <= activationPoint) {
+        currentSection = section.id === "soft-skills" ? "skills" : section.id;
+      }
+    });
+
+    if (currentSection) {
+      setActiveLink(currentSection);
+    }
+  }
+
+  navLinks.forEach((link) => {
+    link.addEventListener("click", () => {
+      const targetSection = link.getAttribute("href").substring(1);
+      setActiveLink(targetSection);
+    });
+  });
 
   window.addEventListener("scroll", updateActiveLink, {
     passive: true,
